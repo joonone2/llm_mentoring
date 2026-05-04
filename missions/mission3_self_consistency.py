@@ -5,14 +5,14 @@ Reference: Wang et al. (2022) "Self-Consistency Improves Chain of Thought Reason
 https://arxiv.org/abs/2203.11171
 
 [실험 목표]
-동일한 문제를 여러 번 풀게 하고 가장 많이 나온 답을 채택하는 Self-Consistency를 구현합니다.
+동일한 문제를 여러 번 풀게 하고 가장 많이 나온 답을 채택하는 Self-Consistency 확인해보기. 
 단일 CoT 대비 얼마나 안정적인지 확인합니다.
 
 [과제]
 1. 코드를 실행하고 N_SAMPLES번의 추론 과정과 최종 채택 답을 확인하세요.
 2. N_SAMPLES를 3, 5, 7로 바꾸며 결과가 달라지는지 실험해보세요.
 3. PROBLEM_IDX를 0~4로 바꿔가며 실험해보세요.
-4. 실험 결과를 정리해서 제출하세요.
+4. 실험 결과 확인해보기
    - N_SAMPLES가 늘어날수록 항상 더 좋은 결과가 나왔나요?
    - Self-Consistency가 단일 CoT보다 효과적이었던 문제는 무엇인가요?
 """
@@ -27,8 +27,8 @@ from utils.data import PROBLEMS, FEW_SHOT_EXAMPLES
 
 # =====================
 # 여기를 수정하세요
-PROBLEM_IDX = 0  # 0~4
-N_SAMPLES = 5    # 샘플링 횟수 (많을수록 API 비용 증가)
+PROBLEM_IDX = 2  # 0~4
+N_SAMPLES = 10    # 샘플링 횟수 (많을수록 API 비용 증가)
 # =====================
 
 problem = PROBLEMS[PROBLEM_IDX]

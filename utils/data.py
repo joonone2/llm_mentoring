@@ -4,29 +4,43 @@
 
 PROBLEMS = [
     {
+        "id": 0,
+        "question": (
+            "What is the angle between the hour and minute hands of a clock "
+            "at 3:40?"
+        ),
+        "answer": "130",
+    },
+    {
         "id": 1,
-        "question": "Janet's ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?",
-        "answer": "18",
+        "question": (
+            "How many two-digit numbers have digits that sum to 10?"
+        ),
+        "answer": "9",
     },
     {
         "id": 2,
-        "question": "A robe takes 2 bolts of blue fiber and half that much white fiber. How many bolts in total does it take?",
-        "answer": "3",
+        "question": (
+            "In how many ways can 5 people be seated around a circular table? "
+            "(Rotations are considered the same.)"
+        ),
+        "answer": "24",
     },
     {
         "id": 3,
-        "question": "Josh decides to try flipping a house. He buys a house for $80,000 and then puts in $50,000 in repairs. This increased the value of the house by 150%. How much profit did he make?",
-        "answer": "70000",
+        "question": (
+            "The sum of all integers from 1 to n equals 210. "
+            "Find n."
+        ),
+        "answer": "20",
     },
     {
         "id": 4,
-        "question": "There are 15 trees in the grove. Grove workers will plant trees in the grove today. After they are done, there will be 21 trees. Grove workers planted 4 trees in the morning. How many trees did they plant in the afternoon?",
-        "answer": "2",
-    },
-    {
-        "id": 5,
-        "question": "Leah had 32 chocolates and her sister had 42. If they ate 35, how many pieces do they have left in total?",
-        "answer": "39",
+        "question": (
+            "Two dice are rolled. Given that the sum is 8, "
+            "how many of the possible outcomes have both dice showing even numbers?"
+        ),
+        "answer": "3",
     },
 ]
 
@@ -41,5 +55,21 @@ FEW_SHOT_EXAMPLES = [
         "question": "Olivia has $23. She bought five bagels for $3 each. How much money does she have left?",
         "cot": "5 bagels for $3 each costs 5 × 3 = $15. 23 - 15 = $8 left.",
         "answer": "8",
+    },
+    # 추가된 예시들
+    {
+        "question": "A train travels 120 miles in 2 hours. What is its average speed in miles per hour?",
+        "cot": "Speed = Distance ÷ Time. 120 miles ÷ 2 hours = 60 mph.",
+        "answer": "60",
+    },
+    {
+        "question": "A rectangle has a length of 8 cm and a width of 5 cm. What is its area?",
+        "cot": "Area = length × width. 8 × 5 = 40 cm².",
+        "answer": "40",
+    },
+    {
+        "question": "Mike had 50 dollars. He spent 30% on lunch. How much does he have left?",
+        "cot": "30% of 50 = 50 × 0.3 = 15 dollars spent. 50 - 15 = 35 dollars left.",
+        "answer": "35",
     },
 ]

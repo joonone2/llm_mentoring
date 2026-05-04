@@ -5,18 +5,17 @@ Reference: Wei et al. (2022) "Chain-of-Thought Prompting Elicits Reasoning in La
 https://arxiv.org/abs/2201.11903
 
 [실험 목표]
-Zero-shot CoT("Let's think step by step")가 추론 과정에 어떤 영향을 주는지 확인합니다.
+CoT("Let's think step by step")가 추론 과정에 어떤 영향을 주는지 확인합니다.
 
 [과제]
-1. 코드를 실행하고 세 방식의 출력을 비교하세요.
+1. 코드를 실행하고 세 방식의 출력을 비교해보기.
 2. PROBLEM_IDX를 0~4로 바꿔가며 실험해보세요.
-3. COT_TRIGGER를 아래 문장들로 바꿔보고 어떤 표현이 가장 효과적인지 비교하세요.
+3. COT_TRIGGER를 아래 문장들로 바꿔보고 어떤 표현이 가장 효과적인지 확인해보기.
    - "Let's think step by step."      <- 원 논문 표현
    - "Think carefully."
    - "단계별로 생각해보자."
-4. 실험 결과를 정리해서 제출하세요.
-   - Zero-shot CoT가 효과적인 문제와 그렇지 않은 문제의 차이는 무엇인가요?
-   - COT_TRIGGER 문구에 따라 결과가 달라졌나요?
+4. 실험 결과 확인해보기.
+   - COT_TRIGGER 문구에 따라 출력 결과가 달라졌나요?
 """
 
 import sys, os
@@ -27,7 +26,7 @@ from utils.data import PROBLEMS, FEW_SHOT_EXAMPLES
 
 # =====================
 # 여기를 수정하세요
-PROBLEM_IDX = 0  # 0~4
+PROBLEM_IDX = 4  # 0~4
 COT_TRIGGER = "Let's think step by step."
 # =====================
 

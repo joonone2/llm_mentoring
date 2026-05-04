@@ -24,7 +24,11 @@ from utils.data import PROBLEMS, FEW_SHOT_EXAMPLES
 
 # =====================
 # 여기를 수정하세요
-PROBLEM_IDX = 0  # 0~4
+PROBLEM_IDX = 2  # 1~5
+
+# 사용할 예시 수 (1 ~ len(FEW_SHOT_EXAMPLES))
+# 예: 1이면 예시 1개, 3이면 예시 3개
+N_EXAMPLES = 3
 # =====================
 
 problem = PROBLEMS[PROBLEM_IDX]
@@ -49,7 +53,9 @@ def few_shot(question, examples):
 
 if __name__ == "__main__":
     q = problem["question"]
+    examples = FEW_SHOT_EXAMPLES[:N_EXAMPLES]  # N_EXAMPLES개만 사용
     print(f"\n정답: {problem['answer']}")
+    print(f"사용 예시 수: {N_EXAMPLES}개")
 
     print_result("Zero-shot", q, zero_shot(q))
-    print_result("Few-shot", q, few_shot(q, FEW_SHOT_EXAMPLES))
+    print_result(f"Few-shot ({N_EXAMPLES}개 예시)", q, few_shot(q, examples))
